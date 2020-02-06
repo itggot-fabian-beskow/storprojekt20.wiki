@@ -8,3 +8,6 @@ Jag har jobbat med mitt ER-diagram och gjort fördigt för mig hur tabeller ska 
 
 ## Dag 3
 Jag har arbetat med att hjälpa andra personer under lektionen. Jag har även jobbar med att få in fler restful routes i mitt projekt. Jag har skapat en relationstabell där jag håller koll på vem som äger vikeln aktie och hur mycket av den dem äger. Jag hade lite svårigheter med att ge namn till routes och förstå hur jag effektivt och snyggt skulle jobba med relationstabellen. Nästa lektion ska jag jobba med försäljning och skapande av aktier.
+
+## Dag 4
+Jag har inte hunnit arbeta speciellt mycket under lektionen då jag hjälpt andra och haft problem med "before" block. När jag började kolla om användare var inloggade i before blocket så började webbläsaren hamna i en oändlig loop när den redirecta till `/error`. Detta borde gå att lösa i framtiden, men hade inte tid att göra det idag. Jag har dokumenterat sidan med filstruktur m.m..

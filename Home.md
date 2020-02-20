@@ -11,3 +11,6 @@ Jag har arbetat med att hjälpa andra personer under lektionen. Jag har även jo
 
 ## Dag 4
 Jag har inte hunnit arbeta speciellt mycket under lektionen då jag hjälpt andra och haft problem med "before" block. När jag började kolla om användare var inloggade i before blocket så började webbläsaren hamna i en oändlig loop när den redirecta till `/error`. Detta borde gå att lösa i framtiden, men hade inte tid att göra det idag. Jag har dokumenterat sidan med filstruktur m.m..
+
+## Dag 5
+Jag flyttade en del av databas hanteringen till model.rb för att göra koden snyggare och enklare att arbeta med. Detta gjorde jag efter MVC principen.

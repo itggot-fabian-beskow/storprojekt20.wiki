@@ -14,3 +14,6 @@ Jag har inte hunnit arbeta speciellt mycket under lektionen då jag hjälpt andr
 
 ## Dag 5
 Jag flyttade en del av databas hanteringen till model.rb för att göra koden snyggare och enklare att arbeta med. Detta gjorde jag efter MVC principen.
+
+## Dag 6
+Jag har nu flyttat ut alla sql queries och databas hantering till model.rb vilket gjort så min kod följer DRY (Don't Repeat Yourself) principerna mycket bättre, vilket är den stora poängen men MVC principen. Jag har också jobbat på mitt CRUD interface för att skapa lite mer interaktion i databaserna. 
